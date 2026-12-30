@@ -1,0 +1,11 @@
+bin/
+out/
+target/
+*.class
+.vscode/
+.idea/
+*.log
+log_execucao.txt
+Thumbs.db
+.DS_Store
+.env
